@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS Selectors Practice</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header id="main-header">
+    <h1 class="title">Welcome to CSS Selector Practice</h1>
+    <p class="subtitle">Test your understanding of elements, IDs, and classes!</p>
+  </header>
+
+  <nav class="nav-bar">
+    <ul>
+      <li class="nav-item"><a href="#">Home</a></li>
+      <li class="nav-item"><a href="#">About</a></li>
+      <li class="nav-item highlight"><a href="#">Practice</a></li>
+      <li class="nav-item"><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="content">
+    <section class="intro">
+      <h2>Element Selectors</h2>
+      <p>Use element selectors to style all paragraphs, headings, or links in the page.</p>
+    </section>
+
+    <section class="examples">
+      <h2 class="section-title">Class Selectors</h2>
+      <p class="note">This paragraph has a <strong>class</strong> selector.</p>
+      <p class="note important">This one has two classes: <em>note</em> and <em>important</em>.</p>
+    </section>
+
+    <section id="special-section">
+      <h2>ID Selectors</h2>
+      <p>This section has an <strong>id</strong> called <code>special-section</code>.</p>
+      <div class="box primary">Primary Box</div>
+      <div class="box secondary">Secondary Box</div>
+      <div class="box">Plain Box</div>
+    </section>
+  </main>
+
+  <footer id="main-footer" class="footer">
+    <p>&copy; 2025 CSS Practice Site</p>
+  </footer>
+
+</body>
+</html>
